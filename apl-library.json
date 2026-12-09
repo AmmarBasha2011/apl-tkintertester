@@ -1,20 +1,20 @@
 {
-  "name": "tkintertester",
-  "package": "tkintertester",
-  "version": "1.0.0",
-  "title": "مكتبة tkintertester — مكتبة tkintertester للغة APL للغة APL",
-  "description": "مكتبة tkintertester للغة APL. كلمات عربية للغة APL تلف حزمة tkintertester.",
-  "entry": "tkintertester_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tkintertester"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tkintertester"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tkintertester"
+ "name": "tkintertester",
+ "package": "tkintertester",
+ "version": "1.0.0",
+ "title": "مكتبة tkintertester للغة APL",
+ "description": "مكتبة tkintertester للغة APL. كلمات عربية للغة APL تلف حزمة tkintertester.",
+ "entry": "tkintertester_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tkintertester"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tkintertester"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tkintertester"
 }
